@@ -1,0 +1,52 @@
+/* Reset/Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Step 1: Add your custom properties (CSS variables) based on Figma here */
+    --primary-color: #007bff; /* Example Blue */
+    --text-color: #333;
+    --font-main: 'Inter', sans-serif; /* Use the font from Figma */
+    /* Add more colors and font sizes */
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Basic Container for centering content and responsiveness */
+.container {
+    max-width: 1200px; /* Adjust this based on your Figma Desktop max-width */
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Base styles for sections */
+.section {
+    padding: 80px 0; /* Example vertical padding */
+}
+
+/* START BUILDING YOUR SECTIONS HERE! 
+    
+    1. Navigation Bar styles (desktop view first)
+    2. Hero section styles
+    3. ... and so on
+    
+    Step 5: Add your media queries for Tablet and Mobile *after* the desktop styles.
+*/
+
+/* Example Media Query Structure (Desktop-First Approach) */
+/*
+@media (max-width: 1024px) {
+    // Tablet styles here
+}
+
+@media (max-width: 768px) {
+    // Mobile styles here, especially for the nav menu
+}
+*/
